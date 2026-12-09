@@ -47,6 +47,4 @@ void validate(const Config& cfg)
     if (same)
         throw std::invalid_argument("Source and destination are the same file");
 
-    if (!cfg.force)
-        throw std::invalid_argument("Destination exists (use -f to overwrite): " + cfg.dstnPath);
 }

@@ -17,8 +17,8 @@ std::optional<Config> parse(int argc, char* argv[])
         ("help,h", "Display the help message")
         ("chunk_count,c", po::value<uint32_t>()->default_value(12),
         "Number of chunks")
-        ("timeout,t", po::value<uint32_t>()->default_value(10),"timeout in seconds")
-        ("force,f", po::bool_switch(), "if used replace the content of destination file if present");
+        ("timeout,t", po::value<uint32_t>()->default_value(10),"timeout in seconds");
+       // ("force,f", po::bool_switch(), "if used replace the content of destination file if present");
 
     po::options_description hidden_options("Hidden Options");
     hidden_options.add_options()
@@ -51,6 +51,6 @@ std::optional<Config> parse(int argc, char* argv[])
         vm["timeout"].as<uint32_t>(),
         vm["src"].as<std::string>(),
         vm["dst"].as<std::string>(),
-        vm["force"].as<bool>()
+      //  vm["force"].as<bool>()
     };
 }

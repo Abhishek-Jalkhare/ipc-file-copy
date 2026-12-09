@@ -15,6 +15,9 @@
 #include <boost/interprocess/sync/interprocess_semaphore.hpp>
 #include <boost/interprocess/windows_shared_memory.hpp>
 #include <boost/interprocess/mapped_region.hpp>
+#include <optional>
+#include <cstdint>
+#include <string>
 constexpr std::size_t CHUNK_SIZE = 64;
 
 namespace ipc = boost::interprocess;
@@ -25,7 +28,6 @@ struct Config
     uint32_t TIMEOUT_SEC ;
     std::string srcPath ;
     std::string dstnPath ;
-    bool force{false};
 };
 
 struct ControlBlock

@@ -44,7 +44,6 @@ Copy_Tool_IPC.exe input.bin output.bin
 | `--help` | `-h` | — | Display the help message |
 | `--chunk_count` | `-c` | `12` | Number of chunks in the shared memory ring buffer |
 | `--timeout` | `-t` | `10` | Timeout in seconds for IPC synchronization |
-| `--force` | `-f` | `false` | Overwrite destination file if it already exists |
 
 ## Project Structure
 
@@ -63,3 +62,4 @@ Copy_Tool_IPC/
     ├── validator.cpp
     └── writer.cpp
 ```
+    
