@@ -1,0 +1,5 @@
+{
+  "dependencies": [
+    "boost-interprocess","boost-program-options"
+  ]
+}
